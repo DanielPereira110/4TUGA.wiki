@@ -1,9 +1,9 @@
-## Visitante:
+## **Visitante:**
 * regista-se;
 * pode ver as várias categorias;
 * visita posts.
 
-## Utilizador:
+## **Utilizador:**
 * faz login;
 * tem as permissões do visitante;
 * comenta posts;
@@ -16,17 +16,17 @@
 * segue editores/administradores;
 * partilha posts nas redes sociais.
 
-## Editor:
+## **Editor:**
 * tem as permissões do utilizador;
 * insere posts;
 * edita os seus posts.
 
-## Administrador:
+## **Administrador:**
 * tem as permissões do editor;
 * administra contas de utilizador e editor;
 * cria novas categorias;
 * cria novas sub-categorias.
 
-## Servidor:
+## **Servidor:**
 * possibilita todas as tarefas disponíveis aos visitantes/ utilizadores/ editores/ administradores;
 * notifica administradores em caso de utilizadores abusivos.
