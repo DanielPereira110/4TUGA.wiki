@@ -1,6 +1,6 @@
 Welcome to the 4TUGA wiki!
 
-# **Home**:
+# **Home:**
 
 * **O 9GAG português, um projeto para entretenimento e lazer;**
 * **Na atualidade existem muitos espaços de humor na internet mas não existe nenhuma comunidade portuguesa;**
