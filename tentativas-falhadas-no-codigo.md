@@ -1,0 +1,12 @@
+Users:
+      -Edit/Delete User:
+               -http://stackoverflow.com/questions/21506753/how-to-delete-users-that-were-created-with-usermanager-createasync
+               -http://stackoverflow.com/questions/23977036/asp-net-mvc-5-how-to-delete-a-user-and-its-related-data-in-identity-2-0
+               -http://stackoverflow.com/questions/23261611/how-to-delete-user-in-asp-net-identity-2
+               -http://stackoverflow.com/questions/20444022/updating-user-data-asp-net-identity
+               -
+      -images:
+               -http://stackoverflow.com/questions/21636583/user-profile-image-asp-net-mvc-identity
+               -http://www.c-sharpcorner.com/UploadFile/0c1bb2/uploading-and-displaying-images-from-database-using-Asp-Net/
+              -
+      -
